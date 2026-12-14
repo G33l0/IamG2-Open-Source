@@ -18,12 +18,12 @@ Anything with a release has a download link in the **Release** column.
 | [**Get-alien-signal**](https://github.com/G33l0/Get-alien-signal) | – | – | 1 | [v1.3.1](https://github.com/G33l0/Get-alien-signal/releases/tag/v1.3.1) | Dec 2026 |
 | [**SteeringFreight**](https://github.com/G33l0/SteeringFreight) | – | PHP | 0 | – | Nov 2026 |
 | [**phoneintel**](https://github.com/G33l0/phoneintel) | – | Python | 0 | – | Nov 2026 |
-| [**imei-generator**](https://github.com/G33l0/imei-generator) | This is an Android app, built to generate imei numbers... | Python | 0 | – | Nov 2026 |
+| [**imei-generator**](https://github.com/G33l0/imei-generator) | This is an Android app, built to generate imei numbers | Python | 0 | – | Nov 2026 |
 | [**REVUEX_Vul_Suite**](https://github.com/G33l0/REVUEX_Vul_Suite) | – | Python | 4 | – | Oct 2026 |
-| [**Pen-Lab**](https://github.com/G33l0/Pen-Lab) | A penetration testing walk-through app for junior Offensive Sec.... | Python | 0 | – | Oct 2026 |
-| [**Genmap**](https://github.com/G33l0/Genmap) | A frontend app for nmap... | Python | 0 | – | Sep 2026 |
-| [**Bin-Tel**](https://github.com/G33l0/Bin-Tel) | This is an app that is built to tell what bin belongs to what bank in real time and accurate data... | Python | 0 | – | Sep 2026 |
-| [**ProxyAtlas**](https://github.com/G33l0/ProxyAtlas) | Discovery and Checker of proxies... | Python | 0 | – | Sep 2026 |
+| [**Pen-Lab**](https://github.com/G33l0/Pen-Lab) | A penetration testing walk-through app for junior Offensive Sec | Python | 0 | – | Oct 2026 |
+| [**Genmap**](https://github.com/G33l0/Genmap) | A frontend app for nmap | Python | 0 | – | Sep 2026 |
+| [**Bin-Tel**](https://github.com/G33l0/Bin-Tel) | This is an app that is built to tell what bin belongs to what bank in real time and accurate data | Python | 0 | – | Sep 2026 |
+| [**ProxyAtlas**](https://github.com/G33l0/ProxyAtlas) | Discovery and Checker of proxies | Python | 0 | – | Sep 2026 |
 | [**workflow-library**](https://github.com/G33l0/workflow-library) | – | – | 0 | – | Sep 2026 |
 | [**PC-SENTINEL**](https://github.com/G33l0/PC-SENTINEL) | – | PowerShell | 0 | – | Sep 2026 |
 | [**nightfall**](https://github.com/G33l0/nightfall) | A load tester tool | Python | 0 | – | Sep 2026 |
@@ -32,7 +32,7 @@ Anything with a release has a download link in the **Release** column.
 | [**All-Domain**](https://github.com/G33l0/All-Domain) | It’s always‑on and self‑updating map of the internet’s active domains, grouped by the technologies they… | Python | 1 | – | Sep 2026 |
 | [**IamG2**](https://github.com/G33l0/IamG2) | I’m an Offensive Security Engineer who specializes in building automated reconnaissance and vulnerability… | – | 1 | – | Aug 2026 |
 | [**domain-atlas**](https://github.com/G33l0/domain-atlas) | – | Python | 0 | – | Aug 2026 |
-| [**Social-Worker**](https://github.com/G33l0/Social-Worker) | Load testing bot....... | Python | 0 | – | Aug 2026 |
+| [**Social-Worker**](https://github.com/G33l0/Social-Worker) | Load testing bot | Python | 0 | – | Aug 2026 |
 | [**PayLas**](https://github.com/G33l0/PayLas) | Mapping the world's merchant payment ecosystem | Python | 0 | – | Aug 2026 |
 | [**Robot-Checks**](https://github.com/G33l0/Robot-Checks) | This is a educational project to understand how atkers perform checking related tasks against multiple domains | Python | 1 | – | Jul 2026 |
 | [**Alien-Tracker**](https://github.com/G33l0/Alien-Tracker) | 🌐 Alien-Track Advanced OSINT Swiss Army Knife – IP, phone, username, email, domain, and port intelligence all… | Python | 1 | – | Jul 2026 |
