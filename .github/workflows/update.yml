@@ -1,0 +1,54 @@
+name: Update the list
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # every hour
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - update.py
+      - README.template.md
+      - tests/**
+      - .github/workflows/update.yml
+
+permissions:
+  contents: write   # commit README.md to this repo
+  actions: write    # keep the hourly schedule switched on
+
+concurrency:
+  group: update-list
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Test
+        run: python3 tests/test_update.py
+
+      - name: Rebuild README.md
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 update.py
+
+      - name: Commit if the list changed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Update the project list"
+          git push
+
+      # GitHub pauses scheduled workflows in repos with no activity for 60 days.
+      # Re-enabling it on every run keeps the hourly check going.
+      - name: Keep the schedule on
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/update.yml/enable"
