@@ -15,7 +15,7 @@ Anything with a release has a download link in the **Release** column.
 
 | Project | About | Language | ★ | Release | Updated |
 |---|---|---|---:|---|---|
-| [**Get-alien-signal**](https://github.com/G33l0/Get-alien-signal) | – | – | 1 | [v1.3.1](https://github.com/G33l0/Get-alien-signal/releases/tag/v1.3.1) | Dec 2026 |
+| [**Get-alien-signal**](https://github.com/G33l0/Get-alien-signal) | – | – | 1 | [v2.0.0](https://github.com/G33l0/Get-alien-signal/releases/tag/v2.0.0) | Dec 2026 |
 | [**SteeringFreight**](https://github.com/G33l0/SteeringFreight) | – | PHP | 0 | – | Nov 2026 |
 | [**phoneintel**](https://github.com/G33l0/phoneintel) | – | Python | 0 | – | Nov 2026 |
 | [**imei-generator**](https://github.com/G33l0/imei-generator) | This is an Android app, built to generate imei numbers | Python | 0 | – | Nov 2026 |
