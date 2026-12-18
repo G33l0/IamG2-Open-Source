@@ -4,7 +4,7 @@
 
 Every public project from [@G33l0](https://github.com/G33l0), in one place.
 
-![projects](https://img.shields.io/badge/projects-36-0b7285?style=flat-square) ![with downloads](https://img.shields.io/badge/with%20downloads-1-5f3dc4?style=flat-square) ![stars](https://img.shields.io/badge/stars-20-e67700?style=flat-square)
+![projects](https://img.shields.io/badge/projects-37-0b7285?style=flat-square) ![with downloads](https://img.shields.io/badge/with%20downloads-2-5f3dc4?style=flat-square) ![stars](https://img.shields.io/badge/stars-21-e67700?style=flat-square)
 
 </div>
 
@@ -15,6 +15,7 @@ Anything with a release has a download link in the **Release** column.
 
 | Project | About | Language | ★ | Release | Updated |
 |---|---|---|---:|---|---|
+| [**Get-BI-Scroll**](https://github.com/G33l0/Get-BI-Scroll) | – | – | 1 | [v1.0.2](https://github.com/G33l0/Get-BI-Scroll/releases/tag/v1.0.2) | Dec 2026 |
 | [**Get-alien-signal**](https://github.com/G33l0/Get-alien-signal) | – | – | 1 | [v2.0.0](https://github.com/G33l0/Get-alien-signal/releases/tag/v2.0.0) | Dec 2026 |
 | [**SteeringFreight**](https://github.com/G33l0/SteeringFreight) | – | PHP | 0 | – | Nov 2026 |
 | [**phoneintel**](https://github.com/G33l0/phoneintel) | – | Python | 0 | – | Nov 2026 |
