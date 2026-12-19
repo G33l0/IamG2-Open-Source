@@ -4,7 +4,7 @@
 
 Every public project from [@G33l0](https://github.com/G33l0), in one place.
 
-![projects](https://img.shields.io/badge/projects-37-0b7285?style=flat-square) ![with downloads](https://img.shields.io/badge/with%20downloads-2-5f3dc4?style=flat-square) ![stars](https://img.shields.io/badge/stars-21-e67700?style=flat-square)
+![projects](https://img.shields.io/badge/projects-36-0b7285?style=flat-square) ![with downloads](https://img.shields.io/badge/with%20downloads-2-5f3dc4?style=flat-square) ![stars](https://img.shields.io/badge/stars-21-e67700?style=flat-square)
 
 </div>
 
@@ -17,7 +17,6 @@ Anything with a release has a download link in the **Release** column.
 |---|---|---|---:|---|---|
 | [**Get-BI-Scroll**](https://github.com/G33l0/Get-BI-Scroll) | – | – | 1 | [v1.0.2](https://github.com/G33l0/Get-BI-Scroll/releases/tag/v1.0.2) | Dec 2026 |
 | [**Get-alien-signal**](https://github.com/G33l0/Get-alien-signal) | – | – | 1 | [v2.0.0](https://github.com/G33l0/Get-alien-signal/releases/tag/v2.0.0) | Dec 2026 |
-| [**SteeringFreight**](https://github.com/G33l0/SteeringFreight) | – | PHP | 0 | – | Nov 2026 |
 | [**phoneintel**](https://github.com/G33l0/phoneintel) | – | Python | 0 | – | Nov 2026 |
 | [**imei-generator**](https://github.com/G33l0/imei-generator) | This is an Android app, built to generate imei numbers | Python | 0 | – | Nov 2026 |
 | [**REVUEX_Vul_Suite**](https://github.com/G33l0/REVUEX_Vul_Suite) | – | Python | 4 | – | Oct 2026 |
@@ -53,7 +52,7 @@ Anything with a release has a download link in the **Release** column.
 | [**cache-vulnerability-toolkit**](https://github.com/G33l0/cache-vulnerability-toolkit) | A powerful toolkit for identifying and testing web cache vulnerabilities, with a focus on custom cache… | Python | 3 | – | Dec 2025 |
 | [**GEELO-Product**](https://github.com/G33l0/GEELO-Product) | – · [site](https://geelo-product.vercel.app) | JavaScript | 1 | – | Jul 2025 |
 
-<sub>Languages here: C · Dart · JavaScript · PHP · PowerShell · Python</sub>
+<sub>Languages here: C · Dart · JavaScript · PowerShell · Python</sub>
 
 ## How this list stays current
 
